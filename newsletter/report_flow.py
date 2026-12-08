@@ -346,9 +346,9 @@ def write_details(source: str, items: list[Candidate], collected: datetime) -> s
     else:
         instructions += "\n프로젝트 순서는 Trending 페이지 순서이며 Star 증가 순으로 재정렬하지 않는다."
     payload = {
-        "model": os.getenv("OPENAI_MODEL", "gpt-6-astra"),
+        "model": os.getenv("OPENAI_MODEL", "gpt-6.2-sol"),
         "store": False,
-        "max_output_tokens": 9000,
+        "max_output_tokens": 3000,
         "instructions": instructions,
         "input": json.dumps(
             {
